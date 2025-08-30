@@ -1,0 +1,17 @@
+import { createGlobalStyle } from "styled-components";
+
+const GlobalStyles = createGlobalStyle`
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+   background-color: #0e3742;
+ color: white;
+ font-family: 'Newsreader', serif;
+}
+
+`;
+export default GlobalStyles;
